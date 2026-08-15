@@ -1,4 +1,10 @@
-/bankstatements
+dist-newstyle/
+.stack-work/
+bankstatements/
 *.o
 *.hi
 main
+*.csv
+*.json
+*.sql
+tmp/
